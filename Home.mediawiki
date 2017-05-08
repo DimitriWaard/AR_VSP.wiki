@@ -1,6 +1,5 @@
-
 =Tracking a yellow ball using opencv=
-
+made by: Dimitri Waard
 
 
 
