@@ -2,9 +2,8 @@
 ===Assignment===
 The assignment is that the student is able to detect and object in a stream and follow this object around. Once the object is no longer visible for the camera, the program must be able to detect the object the moment it is visible again.
 ===What did I do===
-
-
-
+I searched on the internet how to track a ball using opencv. I found the following tutorial. I followed the steps of the tutorial and adjusted the code to what the yellow ball that I wanted to track. It was a bit hard to figure out the right settings for the HSV value to track the ball but after a lot of fine tunning I got the right minimum and maximum values for my thresholds.
+===The code===
 
 ===What did I use===
 To use the program you have to have the following programs on your laptop:
