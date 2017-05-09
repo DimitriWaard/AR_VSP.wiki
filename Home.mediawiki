@@ -3,6 +3,16 @@
 The assignment is that the student is able to detect and object in a stream and follow this object around. Once the object is no longer visible for the camera, the program must be able to detect the object the moment it is visible again.
 ===What did I do===
 I searched on the internet how to track a ball using opencv. I found the following tutorial. I followed the steps of the tutorial and adjusted the code to what the yellow ball that I wanted to track. It was a bit hard to figure out the right settings for the HSV value to track the ball but after a lot of fine tunning I got the right minimum and maximum values for my thresholds.
+
+I also looked into removing the value from HSV. I have used the following line of code for that:
+<source lang="python">
+hsv = cv2.cvtColor(img, cv2.COLOR_BGR2HSV)
+h, s, v = cv2.split(hsv)
+thresh0 = cv2.threshold(h, 25, 70, cv2.THRESH_BINARY_INV)
+thresh1 = cv2.threshold(s, 65, 255, , cv2.THRESH_BINARY)
+mark = (thresh0 + thresh1)
+# mask = cv2.inRange(hsv, yellowLower, yellowUpper)
+</source>
 ===The code===
 Because some of the information in the code can't be seen as text I used:
 <source lang="python">
