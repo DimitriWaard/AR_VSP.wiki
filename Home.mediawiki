@@ -4,6 +4,12 @@ The assignment is that the student is able to detect and object in a stream and 
 ===What did I do===
 I searched on the internet how to track a ball using opencv. I found the following tutorial. I followed the steps of the tutorial and adjusted the code to what the yellow ball that I wanted to track. It was a bit hard to figure out the right settings for the HSV value to track the ball but after a lot of fine tunning I got the right minimum and maximum values for my thresholds.
 ===The code===
+Because some of the information in the code can't be seen as text I used:
+<source lang="python">
+&&
+</source>
+to separate the information from the code. To view the unedited code check the tab <> Code in the top left corner.
+
 <source lang="python">
 # import the necessary packages
 from collections import deque
