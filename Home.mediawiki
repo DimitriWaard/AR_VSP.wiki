@@ -28,7 +28,11 @@ ap.add_argument("-b", "--buffer", type=int, default=64,
 args = vars(ap.parse_args())
 
 # define the lower and upper boundaries of the "yellow"
+
+
 # ball in the HSV color space
+
+
 # then initialize the list of tracked points
 yellowLower = (25, 70, 130) #mimimum value for threshold
 yellowUpper = (65, 255, 255) #maximum value for threshold
