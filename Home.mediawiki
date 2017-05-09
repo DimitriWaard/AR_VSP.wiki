@@ -21,8 +21,6 @@ To use the program you have to have the following programs on your laptop:
 
 - Python3
 
-- [http://www.pyimagesearch.com/2015/09/14/ball-tracking-with-opencv/]
-
 Made by: Dimitri Waard
 
 Click the following link to see how the program works.
