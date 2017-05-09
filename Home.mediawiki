@@ -10,6 +10,8 @@ Because some of the information in the code can't be seen as text I used:
 </source>
 to separate the information from the code. To view the unedited code check the tab <> Code in the top left corner.
 
+Code with information:
+
 <source lang="python">
 # import the necessary packages
 from collections import deque
