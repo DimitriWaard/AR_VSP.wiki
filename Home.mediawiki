@@ -8,18 +8,18 @@ The assignment is that the student is able to detect and object in a stream and 
 
 ===What did I use===
 To use the program you have to have the following programs on your laptop:
-Ros
-Imutils
-ROS usb-cam
-ROS OpenCV3
-ROS OpenCV-Bridge
-Python3
 
+- Ros
 
+- Imutils
 
+- ROS usb-cam
 
+- ROS OpenCV3
 
+- ROS OpenCV-Bridge
 
+- Python3
 
 Made by: Dimitri Waard
 
