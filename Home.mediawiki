@@ -1,6 +1,5 @@
 =Tracking a yellow ball using opencv=
-
-==Assignment==
+===Assignment===
 The student can detect an object (e.g. a marker) and track if it is in the camera's view. 
 
 
