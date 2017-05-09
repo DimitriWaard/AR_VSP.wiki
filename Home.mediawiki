@@ -13,7 +13,7 @@ import imutils
 import cv2
 import sys
 
-# line 9 to 11 allowes the program to work with Python 3 & OpenCV 3
+#line 9 to 11 allowes the program to work with Python 3 & OpenCV 3
 PY3 = sys.version_info[0] == 3
 if PY3:
     xrange = range
