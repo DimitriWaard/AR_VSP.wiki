@@ -1,7 +1,19 @@
 =Tracking a yellow ball using opencv=
-made by: Dimitri Waard
+
+==Assignment==
+The student can detect an object (e.g. a marker) and track if it is in the camera's view. 
 
 
 
 
+
+
+
+
+
+
+
+Made by: Dimitri Waard
+
+Click the following link to see how the program works.
 [https://youtu.be/IRd7M3XMqV0]
