@@ -1,6 +1,7 @@
 =Tracking a yellow ball using opencv=
 ===Assignment===
 The assignment is that the student is able to detect and object in a stream and follow this object around. Once the object is no longer visible for the camera, the program must be able to detect the object the moment it is visible again.
+===What did I do===
 
 
 
